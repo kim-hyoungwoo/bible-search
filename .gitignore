@@ -1,0 +1,17 @@
+# Maven build output
+target/
+
+# Distribution packages
+dist/
+
+# Runtime cache
+bible_cache.dat
+
+# Bible data files (copyright)
+bible_data*.json
+
+# IDE
+.idea/
+
+# Claude
+.claude/
